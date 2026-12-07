@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/aashrithar21/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0070-climbing-stairs) |
+| [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aashrithar21/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -89,9 +90,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/aashrithar21/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Sliding Window
 |  |
 | ------- |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/aashrithar21/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
