@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aashrithar21/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/aashrithar21/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Sorting
 |  |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
+| [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 ## Newton's Method
 |  |
 | ------- |
@@ -112,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
