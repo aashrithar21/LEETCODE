@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/aashrithar21/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
+| [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
 ## Newton's Method
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/aashrithar21/LEETCODE/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
+| [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/aashrithar21/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Sliding Window
 |  |
