@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/aashrithar21/LEETCODE/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/aashrithar21/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/aashrithar21/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/aashrithar21/LEETCODE/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/aashrithar21/LEETCODE/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/aashrithar21/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/aashrithar21/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/aashrithar21/LEETCODE/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aashrithar21/LEETCODE/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
