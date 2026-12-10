@@ -6,11 +6,9 @@ class Solution(object):
 
         for i , j in zip(s, t):
             if i in d_s and d_s[i] != j :
-                return False
-            
+                return False 
             if j in d_t and d_t[j] != i :
                 return False 
-            
             d_s[i] = j
             d_t[j] = i
         return True
