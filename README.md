@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aashrithar21/LEETCODE/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aashrithar21/LEETCODE/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/aashrithar21/LEETCODE/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aashrithar21/LEETCODE/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/aashrithar21/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
@@ -164,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aashrithar21/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
