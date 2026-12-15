@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aashrithar21/LEETCODE/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/aashrithar21/LEETCODE/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/aashrithar21/LEETCODE/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/aashrithar21/LEETCODE/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aashrithar21/LEETCODE/tree/master/0075-sort-colors) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aashrithar21/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/aashrithar21/LEETCODE/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/aashrithar21/LEETCODE/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/aashrithar21/LEETCODE/tree/master/0078-subsets) |
 ## Divide and Conquer
 |  |
@@ -226,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/aashrithar21/LEETCODE/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
