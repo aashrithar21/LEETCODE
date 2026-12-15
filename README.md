@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/aashrithar21/LEETCODE/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aashrithar21/LEETCODE/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/aashrithar21/LEETCODE/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aashrithar21/LEETCODE/tree/master/0136-single-number) |
 | [0198-house-robber](https://github.com/aashrithar21/LEETCODE/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/aashrithar21/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aashrithar21/LEETCODE/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aashrithar21/LEETCODE/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/aashrithar21/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
@@ -194,4 +196,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aashrithar21/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/aashrithar21/LEETCODE/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/aashrithar21/LEETCODE/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
