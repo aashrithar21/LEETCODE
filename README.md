@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/aashrithar21/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/aashrithar21/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aashrithar21/LEETCODE/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/aashrithar21/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/aashrithar21/LEETCODE/tree/master/1929-concatenation-of-array) |
 ## Counting
 |  |
@@ -269,4 +271,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aashrithar21/LEETCODE/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
