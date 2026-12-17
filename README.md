@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aashrithar21/LEETCODE/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/aashrithar21/LEETCODE/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/aashrithar21/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/aashrithar21/LEETCODE/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/aashrithar21/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aashrithar21/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
+| [0503-next-greater-element-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 ## Design
 |  |
@@ -292,4 +294,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/aashrithar21/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aashrithar21/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
