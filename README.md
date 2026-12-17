@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aashrithar21/LEETCODE/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/aashrithar21/LEETCODE/tree/master/0485-max-consecutive-ones) |
+| [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/aashrithar21/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aashrithar21/LEETCODE/tree/master/0704-binary-search) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/aashrithar21/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/aashrithar21/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/aashrithar21/LEETCODE/tree/master/0206-reverse-linked-list) |
+| [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/aashrithar21/LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
@@ -281,9 +283,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aashrithar21/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aashrithar21/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/aashrithar21/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aashrithar21/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/aashrithar21/LEETCODE/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
