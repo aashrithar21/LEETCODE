@@ -19,6 +19,8 @@ class Solution(object):
                 if cur.right:
                     queue.append(cur.right)
                 level.append(cur.val)
+            if level == 2:
+                root.left , root.right = root.right   , root.left
             res.append(level)
         return res
         
