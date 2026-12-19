@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/aashrithar21/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/aashrithar21/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aashrithar21/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/aashrithar21/LEETCODE/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aashrithar21/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/aashrithar21/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Binary Search
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/aashrithar21/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -260,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/aashrithar21/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aashrithar21/LEETCODE/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/aashrithar21/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aashrithar21/LEETCODE/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -402,8 +407,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/aashrithar21/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 ## Trie
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/aashrithar21/LEETCODE/tree/master/0692-top-k-frequent-words) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
