@@ -7,7 +7,7 @@ class Solution(object):
         prev = None
         res = ""
         while prev or heap:
-            if len(heap) == 0:
+            if prev and not heap:
                 return ""
             c , v = heapq.heappop(heap)
             res += v
