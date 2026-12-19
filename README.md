@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/aashrithar21/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/aashrithar21/LEETCODE/tree/master/1929-concatenation-of-array) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/aashrithar21/LEETCODE/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/aashrithar21/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/aashrithar21/LEETCODE/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/aashrithar21/LEETCODE/tree/master/1929-concatenation-of-array) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/aashrithar21/LEETCODE/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Counting
 |  |
 | ------- |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/aashrithar21/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/aashrithar21/LEETCODE/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Merge Sort
 |  |
 | ------- |
