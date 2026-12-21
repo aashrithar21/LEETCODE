@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/aashrithar21/LEETCODE/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/aashrithar21/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/aashrithar21/LEETCODE/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/aashrithar21/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0219-contains-duplicate-ii) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
+| [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1672-richest-customer-wealth](https://github.com/aashrithar21/LEETCODE/tree/master/1672-richest-customer-wealth) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/aashrithar21/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aashrithar21/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -384,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/aashrithar21/LEETCODE/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/aashrithar21/LEETCODE/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/aashrithar21/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/aashrithar21/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
@@ -452,5 +456,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/aashrithar21/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
