@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/aashrithar21/LEETCODE/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/aashrithar21/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/aashrithar21/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aashrithar21/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aashrithar21/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/aashrithar21/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/aashrithar21/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1672-richest-customer-wealth](https://github.com/aashrithar21/LEETCODE/tree/master/1672-richest-customer-wealth) |
 ## Interactive
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/aashrithar21/LEETCODE/tree/master/0226-invert-binary-tree) |
 | [0695-max-area-of-island](https://github.com/aashrithar21/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/aashrithar21/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/aashrithar21/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
