@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/aashrithar21/LEETCODE/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/aashrithar21/LEETCODE/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/aashrithar21/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aashrithar21/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/aashrithar21/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/aashrithar21/LEETCODE/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/aashrithar21/LEETCODE/tree/master/0860-lemonade-change) |
 ## Graph Theory
 |  |
 | ------- |
