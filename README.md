@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/aashrithar21/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/aashrithar21/LEETCODE/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/aashrithar21/LEETCODE/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0904-fruit-into-baskets](https://github.com/aashrithar21/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/aashrithar21/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/aashrithar21/LEETCODE/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
