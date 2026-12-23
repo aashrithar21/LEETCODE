@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aashrithar21/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/aashrithar21/LEETCODE/tree/master/1046-last-stone-weight) |
+| [1207-unique-number-of-occurrences](https://github.com/aashrithar21/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/aashrithar21/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/aashrithar21/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/aashrithar21/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/aashrithar21/LEETCODE/tree/master/0997-find-the-town-judge) |
+| [1207-unique-number-of-occurrences](https://github.com/aashrithar21/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 ## Newton's Method
 |  |
