@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/aashrithar21/LEETCODE/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/aashrithar21/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/aashrithar21/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aashrithar21/LEETCODE/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/aashrithar21/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0503-next-greater-element-ii) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aashrithar21/LEETCODE/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/aashrithar21/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aashrithar21/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/aashrithar21/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aashrithar21/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/aashrithar21/LEETCODE/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/aashrithar21/LEETCODE/tree/master/0692-top-k-frequent-words) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/aashrithar21/LEETCODE/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/aashrithar21/LEETCODE/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/aashrithar21/LEETCODE/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/aashrithar21/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/aashrithar21/LEETCODE/tree/master/1137-n-th-tribonacci-number) |
@@ -506,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aashrithar21/LEETCODE/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/aashrithar21/LEETCODE/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/aashrithar21/LEETCODE/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aashrithar21/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/aashrithar21/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/aashrithar21/LEETCODE/tree/master/0767-reorganize-string) |
