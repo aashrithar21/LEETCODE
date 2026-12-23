@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aashrithar21/LEETCODE/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/aashrithar21/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/aashrithar21/LEETCODE/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aashrithar21/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/aashrithar21/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aashrithar21/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/aashrithar21/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aashrithar21/LEETCODE/tree/master/0022-generate-parentheses) |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/aashrithar21/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0692-top-k-frequent-words](https://github.com/aashrithar21/LEETCODE/tree/master/0692-top-k-frequent-words) |
 ## Geometry
 |  |
