@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/aashrithar21/LEETCODE/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/aashrithar21/LEETCODE/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/aashrithar21/LEETCODE/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/aashrithar21/LEETCODE/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/aashrithar21/LEETCODE/tree/master/0075-sort-colors) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/aashrithar21/LEETCODE/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/aashrithar21/LEETCODE/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/aashrithar21/LEETCODE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/aashrithar21/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/aashrithar21/LEETCODE/tree/master/0070-climbing-stairs) |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/aashrithar21/LEETCODE/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/aashrithar21/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/aashrithar21/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/aashrithar21/LEETCODE/tree/master/0767-reorganize-string) |
