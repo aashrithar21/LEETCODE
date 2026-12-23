@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/aashrithar21/LEETCODE/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/aashrithar21/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/aashrithar21/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aashrithar21/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/aashrithar21/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aashrithar21/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aashrithar21/LEETCODE/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/aashrithar21/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Binary Search
 |  |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/aashrithar21/LEETCODE/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/aashrithar21/LEETCODE/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/aashrithar21/LEETCODE/tree/master/0860-lemonade-change) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Graph Theory
 |  |
 | ------- |
