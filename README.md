@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/aashrithar21/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/aashrithar21/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/aashrithar21/LEETCODE/tree/master/1672-richest-customer-wealth) |
+| [1710-maximum-units-on-a-truck](https://github.com/aashrithar21/LEETCODE/tree/master/1710-maximum-units-on-a-truck) |
 | [1929-concatenation-of-array](https://github.com/aashrithar21/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/aashrithar21/LEETCODE/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Bit Manipulation
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/aashrithar21/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/aashrithar21/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1710-maximum-units-on-a-truck](https://github.com/aashrithar21/LEETCODE/tree/master/1710-maximum-units-on-a-truck) |
 ## Binary Search
 |  |
 | ------- |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/aashrithar21/LEETCODE/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/aashrithar21/LEETCODE/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/aashrithar21/LEETCODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1710-maximum-units-on-a-truck](https://github.com/aashrithar21/LEETCODE/tree/master/1710-maximum-units-on-a-truck) |
 ## Graph Theory
 |  |
 | ------- |
